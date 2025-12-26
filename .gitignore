@@ -1,0 +1,17 @@
+# Secrets 
+.env
+
+# System & Cache Files 
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Virtual Environment 
+venv/
+.venv/
+
+# Ignore all PDFs...
+*.pdf
+
+# ...EXCEPT the sample PDF (Keep this for the demo)
+!data/Prompt Engineering.pdf
